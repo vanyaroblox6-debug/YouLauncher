@@ -22,7 +22,11 @@
 - **ОЗУ:** от 4 ГБ (сам лаунчер занимает около 100–200 МБ).
 - **Java:** Java 8 (x64) для старых версий (`1.4.2`, `1.5.2`) и Java 17 / 21+ (x64) для новых версий Minecraft.
 - **Данные:** хранятся локально в `%USERPROFILE%\.youlauncher` и не стираются при обновлении `.exe`.
+-  **32-bit (x86):** отдельная 32-битная сборка появится позже (пока доступен только 64-битный билд).
+
 
 ## English
 
 **YouLauncher** is a customizable Windows x64 Minecraft launcher with isolated profiles, one-click `.zip` world backups, a server ping widget with quick join, Liquid Glass themes with live wallpaper, automatic legacy audio setup, crash-report summaries, GitHub self-updates, and instant Russian/English switching.
+A separate 32-bit (x86) build is planned for later.
+
