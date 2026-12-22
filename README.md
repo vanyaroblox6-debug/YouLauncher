@@ -1,14 +1,10 @@
-<div align="center">
-  <h1>YouLauncher</h1>
-  <p><strong>твой лаунчер. Твои решения.</strong> · <em>your launcher. Your choices.</em></p>
-  <p>
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Download YouLauncher.exe">
-    </a>
-    <img src="https://shields.io" alt="Windows x64">
-    <img src="https://shields.io" alt="RU and EN">
-  </p>
-</div>
+# YouLauncher
+
+**твой лаунчер. Твои решения.** · *your launcher. Your choices.*
+
+[![Download YouLauncher.exe](https://img.shields.io/badge/Download-YouLauncher.exe-ff7a1a?style=for-the-badge)](https://github.com/vanyaroblox6-debug/YouLauncher/releases/latest/download/YouLauncher.exe)
+![Windows x64](https://img.shields.io/badge/Platform-Windows%20x64-1c120b?style=for-the-badge)
+![RU and EN](https://img.shields.io/badge/Lang-RU%20%7C%20EN-ffb347?style=for-the-badge)
 
 ## Что внутри
 
